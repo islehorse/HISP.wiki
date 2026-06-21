@@ -27,3 +27,14 @@ master-site: localhost:12323
 game-site: localhost:12322
 hispd: localhost:12321
 ```
+
+# Debian apt-get (systemd service)
+Install on Ubuntu or Debian via APT:
+```
+sudo curl https://silica.codes/api/packages/islehorse/debian/repository.key -o /etc/apt/keyrings/forgejo-islehorse.asc
+echo "deb [signed-by=/etc/apt/keyrings/forgejo-islehorse.asc] https://silica.codes/api/packages/islehorse/debian debian main" | sudo tee -a /etc/apt/sources.list.d/hisp.list
+sudo apt update
+```
+
+you can configure your server in ``/etc/hisp/server.properties``
+and start the server using `systemctl start hisp`
