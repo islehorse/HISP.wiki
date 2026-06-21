@@ -26,4 +26,6 @@ to play singleplayer, just select "Play Singleplayer", and it will start a local
 ## LAN Play
 
 to connect to another user running it on a local network, enter their computers Local IP address; 
-(can be found via 'ipconfig' in windows, 'ifconfig' in linux or macos) and use port 12321.
+
+you can get your local ip address by running ``ipconfig`` in a windows terminal;
+or by using ``ifconfig`` in MAC or LINUX terminal.
