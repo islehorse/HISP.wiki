@@ -2,4 +2,4 @@ HISP (Horse Isle Server Project) is a server-emulator for the Flash-based MMORPG
 
 Page index:
 - [Stand Alone Version](Stand Alone)
-- [Installation](Installation)
+- [Running a server](Running-a-server)
