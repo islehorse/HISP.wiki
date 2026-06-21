@@ -1,6 +1,7 @@
 HISP can be installed and setup in multiple ways, depending on what you need;
-
-# Docker
+# Linux
+instructions on how to setup the server on Linux OS 
+## Docker
 HISP can be run using Docker; 
 first; download the [production docker-compose](https://github.com/islehorse/HISP/blob/master/docker/docker-compose-production.yml)
 rename it "docker-compose.yml"
@@ -28,7 +29,7 @@ game-site: localhost:12322
 hispd: localhost:12321
 ```
 
-# Debian apt-get (systemd service)
+## Debian apt-get (systemd service)
 Install on Ubuntu or Debian via APT:
 ```
 sudo curl https://silica.codes/api/packages/islehorse/debian/repository.key -o /etc/apt/keyrings/forgejo-islehorse.asc
