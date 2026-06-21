@@ -14,6 +14,7 @@ Can be downloaded from here;
 
 
 upon opening it your given a very simple UI;
+
 <img width="562" height="129" alt="image" src="https://github.com/user-attachments/assets/7ad13695-40b1-4408-b9f4-b78d8fc71e29" />
 
 to play singleplayer, just select "Play Singleplayer", and it will start a local server and automatically connect you to it;
