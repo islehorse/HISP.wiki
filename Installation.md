@@ -37,4 +37,5 @@ sudo apt update
 ```
 
 you can configure your server in ``/etc/hisp/server.properties``
+
 and start the server using `systemctl start hisp`
