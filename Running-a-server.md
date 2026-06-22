@@ -83,7 +83,7 @@ systemctl start hisp
 ```
 
 Continue to:
-- Installing SQL Database
+- [Setup SQL Database](Setup-SQL-Database)
 
 ## Manual Install 
 
@@ -112,7 +112,7 @@ if your using systemd as your init system; you can create a systemd service usin
 however simply running the ``hispd`` binary should be enough to run the server; -- it does not need systemd.
 
 Continue to:
-- Installing SQL Database
+- [Setup SQL Database](Setup-SQL-Database)
 
 # Windows
 Instructions for how to install the server on Windows-based OS;
@@ -129,7 +129,7 @@ you can download the HISP daemon for windows here;
 you can start the server by running "HISPd.exe";
 
 Continue to:
-- Installing SQL Database
+- [Setup SQL Database](Setup-SQL-Database)
 
 # MacOS
 You really should not try run a server on MacOS,
