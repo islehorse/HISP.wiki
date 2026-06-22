@@ -118,5 +118,5 @@ after that click save and then close;
 and you are done with database configuration; 
 
 Continue to: 
- - Configuring Web Server
+ - [Setup web server](Setup-Web-Server)
 
