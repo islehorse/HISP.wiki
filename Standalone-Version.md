@@ -22,6 +22,8 @@ upon opening the "MPN00BS" binary,  it should give you a very simple UI;
 
 
 to play singleplayer, just select "Play Singleplayer", and it will start a local server and automatically connect you to it;
+the "Multiplayer" option will let you input a server address and port and connect to it;
+which can be useful for accessing servers without the whole PHP website setup,
 
 ## LAN Play
 
