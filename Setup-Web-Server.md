@@ -69,8 +69,6 @@ first you'll need to download the latest version of the website files, they can 
  - [game-site](https://github.com/islehorse/HISP/releases/latest/download/HISP-Web-Game.zip)
 
 and extract them wherever you want to run the webserver from;
-in this case we will go with ``/var/www/master-site`` and ``/var/www/game-site``
-however it can be stored anywhere,
 
 ## Linux
 ### nginx
@@ -118,6 +116,7 @@ server {
 
 once again, you should change ``master.islehorse.com`` with your own domain name, 
 and also change the ``root, access_log, error_log`` to your preferred paths
+e.g we assume that the master-site files are stored in ``/var/www/master.islehorse.com``
 
 now we want to create another one for the game-site;
 
@@ -164,9 +163,14 @@ server {
         }
 }
 ```
-this one contains an extra configuration for handling websockets,
-if you have websocket disabled in the game-server you can remove the /ws/ entry here;
-if you are running your hisp game server at a different location, you may want to change the :12321 part,
+
+once again, you should change ``game.islehorse.com`` with your own domain name, 
+and also change the ``root, access_log, error_log`` to your preferred paths
+e.g we assume that the master-site files are stored in ``/var/www/game.islehorse.com``
+
+also this one contains an extra configuration for handling websockets,
+- if you have websocket disabled in the game-server you can remove the /ws/ block here;
+- if you are running your hisp game server at a different location, you may want to change the :12321 part,
 
 finally we want to enable the sites, to do this we symlink it from /sites-available into /sites-enabled
 
