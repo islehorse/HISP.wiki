@@ -120,6 +120,8 @@ Continue to:
 Instructions for how to install the server on Windows-based OS;
 only manual installation is available for windows, and has to be Windows 7 or newer.
 
+## Manual Install
+
 you can download the HISP daemon for windows here;
 
 - For [32-bit Windows](https://github.com/islehorse/HISP/releases/latest/download/HISP-Win32.zip)
@@ -137,6 +139,8 @@ You really should not try run a server on MacOS,
 however builds of HISPd for MacOS are still provided if you want them;
 
 .. you will have to figure out how to run a webserver and database of it yourself however.
+
+## Manual install
 
 the download for HISP daemon for mac can be found here;
 
