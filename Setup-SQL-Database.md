@@ -1,4 +1,4 @@
-As mentioned on the [Running a server](Running-a-server) page, HISP consists of multiple parts; one of which is a SQL Database to store player information, 
+As mentioned on the [Setting up a server](Setting-up-a-server) page, HISP consists of multiple parts; one of which is a SQL Database to store player information, 
  .. we would recommend using ``mariadb`` for this, however in theory Oracle SQL Server should also work;
 
 
