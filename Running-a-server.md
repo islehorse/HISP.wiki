@@ -26,12 +26,10 @@ save it as ``docker-compose.yml``
 you can edit this if you need to change e.g external ports; or run multiple servers;
 however the docker-compose contains a minimal setup for the following;
 
-```
- 1 game-server,
- 1 game-site, 
- master site 
- mariadb database
-```
+ - 1 game-server,
+ - 1 game-site, 
+ - master site 
+ - mariadb database
 
 
 Create a file named ".env" and include the following variables;
