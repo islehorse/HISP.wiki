@@ -2,8 +2,8 @@ As mentioned on the [Running a server](Running-a-server) page, HISP consists of 
  .. we would recommend using ``mariadb`` for this, however in theory Oracle SQL Server should also work;
 
 
-# Installing mariadb
-The following is instructions on how to install MariaDB, you can skip to configuration if you have already installed it or otherwise are already using mariadb for something else, 
+# Installing MariaDB
+You can skip to configuration if you have already installed it or otherwise are already using MariaDB, or Oracle SQL Server for something else, 
 
 ## Linux
 
@@ -31,9 +31,9 @@ take note of the ``TCP Port`` mentioned here, you might need it later when conne
 
 
 
-once thats done it should be installed, 
+MariaDB should now be installed; 
 
-# Configuring mariadb
+# Configuring MariaDB
 Here is instructions on how to configure your mariadb databases so that HISP can connect to them,
 
 ## Command Line
