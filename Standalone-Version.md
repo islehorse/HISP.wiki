@@ -6,14 +6,14 @@ instead it is intended for situations such as local multiplayer or playing singl
 it can also be used to connect to other HISP servers fairly easily, as a 'launcher' of sorts.
  .. it will have faster load times than connecting via web; 
 
-Can be downloaded from here;
+# Download 
 - [Windows 64 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Win64-Noobs.zip)
 - [Windows 32 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Win32-Noobs.zip)
 - [Linux 64 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Linux-Noobs.tar.gz)
 - [Mac OS (INTEL) 64 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Mac64-Noobs.tar.gz)
 
-
-upon opening it your given a very simple UI;
+# Usage
+upon opening the "MPN00BS" binary,  it should give you a very simple UI;
 
 
 
