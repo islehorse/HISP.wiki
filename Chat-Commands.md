@@ -5,7 +5,7 @@ while player commands start with an '!' sign
 
 parameters enclosed in triangle brackets are required, however parameters enclosed in square brackets are optional
 
-the following commands are only accessible to moderators
+# Admin Commands
 ```
     %GIVE                 
               OBJECT <itemid / RANDOM> [username / ALL]         
@@ -27,8 +27,7 @@ the following commands are only accessible to moderators
     %SHUTDOWN
 ```
 
-there are also commands specifically for moderators;
-
+# Moderator Commands
 ```
     %KICK <username> [reason]         
     %RULES <username>          
@@ -39,6 +38,7 @@ there are also commands specifically for moderators;
     %ESCAPE               
 ```
 
+# Player Commands
 the player commands are the same as on the original server, except for the additional !VERSION
 ```
     !VERSION 
