@@ -9,7 +9,7 @@ it can also be used to connect to other HISP servers fairly easily, as a 'launch
 # Download 
 - [Windows 64 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Win64-Noobs.zip)
 - [Windows 32 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Win32-Noobs.zip)
-- [Linux 64 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Linux-Noobs.tar.gz)
+- [Linux x86_64](https://github.com/islehorse/HISP/releases/latest/download/HISP-Linux-Noobs.tar.gz)
 - [Mac OS (INTEL) 64 bit](https://github.com/islehorse/HISP/releases/latest/download/HISP-Mac64-Noobs.tar.gz)
 
 # Usage
