@@ -59,7 +59,7 @@ once that starts up, you should have;
 - ``HISPd`` on :12321
 
 Continue to:
--> Configuring your server
+- Configuring your server
 
 ## Debian package (systemd service)
 Install on Ubuntu or Debian via apt:
@@ -85,7 +85,7 @@ systemctl start hisp
 ```
 
 Continue to:
--> Installing SQL Database
+- Installing SQL Database
 
 ## Manual Install 
 
@@ -110,11 +110,11 @@ if your using systemd as your init system; you can create a systemd service usin
 ```
 ./hispd --install-service
 ```
-however simply running the binary in the background should be enough to run the server;
-and it should not need systemd at all.
+
+however simply running the ``hispd`` binary should be enough to run the server; -- it does not need systemd.
 
 Continue to:
--> Installing SQL Database
+- Installing SQL Database
 
 # Windows
 Instructions for how to install the server on Windows-based OS;
@@ -129,10 +129,9 @@ you can download the HISP daemon for windows here;
 - For [ARM64 based Windows](https://github.com/islehorse/HISP/releases/latest/download/HISP-WinARM64.zip)
 
 you can start the server by running "HISPd.exe";
-.. however it will most likely crash due to incorrect database credentials
 
 Continue to:
--> Installing SQL Database
+- Installing SQL Database
 
 # MacOS
 You really should not try run a server on MacOS,
@@ -142,7 +141,7 @@ however builds of HISPd for MacOS are still provided if you want them;
 
 ## Manual install
 
-the download for HISP daemon for mac can be found here;
+the download for HISP daemon for MacOS can be found here;
 
 - For [INTEL Mac](https://github.com/islehorse/HISP/releases/latest/download/HISP-Mac64.tar.gz)
 - For [ARM MAC](https://github.com/islehorse/HISP/releases/latest/download/HISP-MacARM64.tar.gz)
